@@ -9,7 +9,7 @@
 
 ### Jacob Ulbrich
 
-* Work on the front-end of the home page to establish the home page display.
+* Work on the front-end of the home page to establish the home page display (FR-16).
 
 ### Loc Phan
 
