@@ -1,14 +1,14 @@
 # Sprint 1
 
-**Sebastian Newberry**
+### Sebastian Newberry
 
-## Parsa Nematollahe
+### Parsa Nematollahe
 
-## Jacob Ulbrich
+### Jacob Ulbrich
 
-## Loc Phan
+### Loc Phan
 
-## Ian Crowe-Sittig
+### Ian Crowe-Sittig
 
 * Work on the front-end aspect of the explore page's listings.
 * Work on displaying the contents of the database's listings on the explore page.
