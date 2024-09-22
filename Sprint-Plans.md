@@ -14,6 +14,9 @@
 ### Loc Phan
 
 ### Ian Crowe-Sittig
+* Complete [FR-5] <Storage of Essential Profile Information>
+   * Work on page to enter profile information
+   * Work on the profile display page
 
 # Sprint 2
 
