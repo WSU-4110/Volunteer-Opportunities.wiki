@@ -1,6 +1,6 @@
 # Sprint 1
 
-## Sebastian Newberry
+** Sebastian Newberry
 
 ## Parsa Nematollahe
 
