@@ -9,6 +9,8 @@
 
 ### Jacob Ulbrich
 
+* Work on the front-end of the home page to establish the home page display.
+
 ### Loc Phan
 
 ### Ian Crowe-Sittig
