@@ -9,7 +9,7 @@
 
 ### Parsa Nematollahe
 
-**Begin Working on FR-10 \<Search for Keywords\> and FR-12 \<View Compatible Listings\>**
+**Begin Working on FR-10 \<Search for Keywords\>, FR-12 \<View Compatible Listings\>**
 * Work on the front-end aspect of the explore page's listings.
 * Work on displaying the contents of the database's listings on the explore page.
 
