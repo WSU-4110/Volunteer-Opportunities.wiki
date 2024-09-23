@@ -2,7 +2,7 @@
 
 ### Sebastian Newberry
 
-**Complete FR-06 <Account Creation with Third Party Login and Additional User Information>, FR-13 <Toggle View>, FR-11 <Page Navigation>**
+**Complete FR-06 \<Account Creation with Third Party Login and Additional User Information\>, FR-13 \<Toggle View\>, FR-11 \<Page Navigation\>**
 * Work on creating a navigation bar in order for users to easily be able to navigate between all of our pages.
 * Work on implementing OAuth so that users can use Google to sign-in. Eventually we will expand the OAuth providers to other providers besides just Google.
 * Work on implementing a toggle between a volunteer view and an organization view in order to display different webpages for volunteers and organizations. This toggle state will be stored in a global state in React so that all pages have access to it.
