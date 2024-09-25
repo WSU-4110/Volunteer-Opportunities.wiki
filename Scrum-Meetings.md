@@ -12,6 +12,8 @@ Additionally, we broke down our requirements into a product backlog for sprint 1
 
 **Jacob** will begin working on making a home page for the website that looks good.
 
+**Loc** will be working on the viewer pages for different points of view between volunteers and organizations.
+
 
 
 We will also collectively add dummy data into the database so that we can work with data when building or site to easily visualize things.
