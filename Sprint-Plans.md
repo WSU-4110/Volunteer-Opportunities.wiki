@@ -21,8 +21,8 @@
 ### Loc Phan
 
 **Begin working on FR-14 \<Initiate Individual Conversations\>**
-*Work on the front-end of the viewer pages.
-*Implement functionality to allow users to initiate individual conversations between volunteers and organizations.
+* Work on the front-end of the viewer pages.
+* Implement functionality to allow users to initiate individual conversations between volunteers and organizations.
 
 ### Ian Crowe-Sittig
 **Complete [FR-5] \<Storage of Essential Profile Information\>**
