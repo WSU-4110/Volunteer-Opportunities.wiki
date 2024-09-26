@@ -25,9 +25,12 @@
 * Implement functionality to allow users to initiate individual conversations between volunteers and organizations.
 
 ### Ian Crowe-Sittig
-**Complete [FR-5] \<Storage of Essential Profile Information\>**
+**Complete [FR-5] <Storage of Essential Profile Information\>**
 * Work on page to enter profile information
 * Work on the profile display page
+** Complete [FR-2] <Creating Organizations>
+* Work on page to enter Organization information
+* Work on organization display page 
 
 # Sprint 2
 
