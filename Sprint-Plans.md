@@ -20,9 +20,9 @@
 
 ### Loc Phan
 
-**Begin working on FR-14 \<Initiate Individual Conversations\>**
+**Begin working on FR-3 \<Create listings\>**
 * Work on the front-end of the viewer pages.
-* Implement functionality to allow users to initiate individual conversations between volunteers and organizations.
+* Implement functionality to allow users to create listings.
 
 ### Ian Crowe-Sittig
 **Complete [FR-5] <Storage of Essential Profile Information\>**
