@@ -17,3 +17,7 @@ Additionally, we broke down our requirements into a product backlog for sprint 1
 
 
 We will also collectively add dummy data into the database so that we can work with data when building or site to easily visualize things.
+
+### 9/27/2024
+
+Within this meeting we discussed what our plans are going to be for the next week. We also made sure nobody had any questions before moving forward. We also spent time discussing and working on our UML Use Case Diagram assignment.
