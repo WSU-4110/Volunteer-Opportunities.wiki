@@ -21,3 +21,7 @@ We will also collectively add dummy data into the database so that we can work w
 ### 9/27/2024
 
 Within this meeting we discussed what our plans are going to be for the next week. We also made sure nobody had any questions before moving forward. We also spent time discussing and working on our UML Use Case Diagram assignment.
+
+### 9/29/2024
+
+We discussed the progress that each one of us made. We made sure we planned out we would have ready for class on Tuesday.
