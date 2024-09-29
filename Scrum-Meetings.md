@@ -20,8 +20,22 @@ We will also collectively add dummy data into the database so that we can work w
 
 ### 9/27/2024
 
-Within this meeting we discussed what our plans are going to be for the next week. We also made sure nobody had any questions before moving forward. We also spent time discussing and working on our UML Use Case Diagram assignment.
+Within this meeting we discussed what our plans are going to be for the next week. We also made sure nobody had any questions before moving forward. We also spent time discussing and working on our UML Use Case Diagram assignment. We spend the most time on our UML Diagram.
+
+**Sebastian**, **Ian**, **Jacob**, **Parsa**, and **Loc** collaborated in figuring out a way to model all features of our application. We all collaborated on a word document to brainstorm ideas for the diagram. This includes the messaging, searching, filtering, and creating profiles, listings, skills, and more.
+
+**Parsa** drew out the diagram in draw.io.
 
 ### 9/29/2024
 
 We discussed the progress that each one of us made. We made sure we planned out we would have ready for class on Tuesday.
+
+**Parsa** finished the UML Use Case Diagram. He added multiplicities to all of our relationships.
+
+**Loc** Demonstrated his template for viewing organization and volunteer profiles.
+
+**Sebastian** added updates on how the file upload was coming along. He made an account with Convex and started working on configuring file upload in the backend and adding database functionality to allow it to work.
+
+**Ian** is finishing with the profile pages for both organizations and users. He also is implementing the add organization page.
+
+**Jacob** is finishing with designs for the home page. He is starting to code out the page and implement his designs.
