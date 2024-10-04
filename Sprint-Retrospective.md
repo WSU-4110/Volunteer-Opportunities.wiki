@@ -17,3 +17,7 @@ For sprint 1, I created the home page for the website. I wanted to make a good l
 - However, after the sprint 1 presentation I realized that there are a few changes I wanted to implement on my page. An example of this would be a carousel for all of our profiles instead of listing all of them. 
 
 - I also want to implement some animations on my page to make the site look more sleek. An example of this would be a typewriter at the top of the page instead of just plain text. Along with this, I want to implement something like an image slideshow to go along with the typewriter to make the page look more professional.
+
+### Sebastian Newberry
+
+### Loc Phan
