@@ -41,3 +41,5 @@ We discussed the progress that each one of us made. We made sure we planned out 
 **Jacob** is finishing with designs for the home page. He is starting to code out the page and implement his designs.
 
 ### 10/4/2024
+
+We worked on our retrospective and our sprint plan for sprint 2
