@@ -39,3 +39,5 @@ We discussed the progress that each one of us made. We made sure we planned out 
 **Ian** is finishing with the profile pages for both organizations and users. He also is implementing the add organization page.
 
 **Jacob** is finishing with designs for the home page. He is starting to code out the page and implement his designs.
+
+### 10/4/2024
