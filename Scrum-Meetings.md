@@ -42,4 +42,4 @@ We discussed the progress that each one of us made. We made sure we planned out 
 
 ### 10/4/2024
 
-We worked on our retrospective and our sprint plan for sprint 2
+We worked on our retrospective and our sprint plan for sprint 2.
