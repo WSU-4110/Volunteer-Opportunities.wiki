@@ -44,12 +44,12 @@ We discussed the progress that each one of us made. We made sure we planned out 
 
 We worked on our retrospective and our sprint plan for sprint 2.
 
-**Parsa** wishes to finish FR-10 <Search for Keywords>, FR-12 <View Compatible Listings>, and make the explore page more aesthetic.
+**Parsa** wishes to finish FR-10 (Search for Keywords), FR-12 (View Compatible Listings), and make the explore page more aesthetic.
 
 **Loc** wishes to further refine the viewer pages to make them more aesthetic and functional.
 
 **Sebastian** wishes to work on making the messaging page functional
 
-**Ian** wishes to finish FR-7 <Editing account profile information>, implementing file storage in an AWS bucket, work on displaying listings on the Organization and Volunteer pages, and making his pages more aesthetic.
+**Ian** wishes to finish FR-7 (Editing account profile information), implementing file storage in an AWS bucket, work on displaying listings on the Organization and Volunteer pages, and making his pages more aesthetic.
 
 **Jacob** wishes to add a carousel for the profiles on the home page, implement animations into some of the elements, and add an image slideshow with a typewriter animation to make the website more professional.
