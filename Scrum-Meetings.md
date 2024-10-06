@@ -62,8 +62,8 @@ We finished the sprint 2 plan and the sprint 1 retrospective.
 
 **Loc** is continuing to work on the viewer pages and make changes for the look of the login page.
 
-**Sebastian**
+**Sebastian** is working on navigation bar and messaging page.
 
-**Ian**
+**Ian** is working on setting up S3 bucket for file storage
 
 **Jacob** is continuing to implement the carousel feature on the home page.
