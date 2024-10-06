@@ -53,3 +53,5 @@ We worked on our retrospective and our sprint plan for sprint 2.
 **Ian** wishes to finish FR-7 (Editing account profile information), implementing file storage in an AWS bucket, work on displaying listings on the Organization and Volunteer pages, and making his pages more aesthetic.
 
 **Jacob** wishes to add a carousel for the profiles on the home page, implement animations into some of the elements, and add an image slideshow with a typewriter animation to make the website more professional.
+
+### 10/6/2024
