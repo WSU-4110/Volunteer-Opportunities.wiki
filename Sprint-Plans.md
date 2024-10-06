@@ -65,6 +65,7 @@
 * Finish working on the viewer pages
 * Collaborate with Sebastian to work on FR-9.
 * Assist other team members as needed.
+* Work on the design of the login page.
 
 ### Ian Crowe-Sittig
 **Work on FR-7 \<Edit Profile\>**
