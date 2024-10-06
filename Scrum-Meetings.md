@@ -56,7 +56,7 @@ We worked on our retrospective and our sprint plan for sprint 2.
 
 ### 10/6/2024
 
-**Parsa**
+**Parsa** is starting to work on FR-10 (Search for Keywords)
 
 **Loc**
 
