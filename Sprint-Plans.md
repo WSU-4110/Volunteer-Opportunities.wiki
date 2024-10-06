@@ -54,7 +54,7 @@
 
 ### Jacob Ulbrich
 
-**Update the home page (FR-16 \<Homepage Display\>)**
+**Work on FR-16 \<Homepage Display\>**
 * Add some animations onto the page such as a carousel, typewriter and image slideshow
 * Make the home page look as professional and complete as possible
 * Assisting the other teammates as much as possible.
