@@ -60,7 +60,7 @@ We finished the sprint 2 plan and the sprint 1 retrospective.
 
 **Parsa** is starting to work on FR-10 (Search for Keywords)
 
-**Loc**
+**Loc** is continue work on the viewer pages.
 
 **Sebastian**
 
