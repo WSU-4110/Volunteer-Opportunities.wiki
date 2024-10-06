@@ -10,6 +10,10 @@ For sprint 1, I completed a functional explore page. The explore page allows use
 
 ### Ian Crowe-Sittig
 
+For sprint 1 I worked on the forms for organization and volunteer along with their associated viewer pages.  Since I focused mostly on backend for the sprint 1 presentation some of the pages need more styling. 
+
+For sprint 2 I plan to work on [FR-7] to allow users to Edit their picture by implementing file storage in an AWS bucket.  Next is to improve the styling and overall look of the pages.  The third is to decide how to display listings and organizations on the Organization and Volunteer pages.
+
 ### Jacob Ulbrich
 
 For sprint 1, I created the home page for the website. I wanted to make a good looking page for the user to see as soon as they get on the site and provide the user with information of our page.
@@ -21,3 +25,6 @@ For sprint 1, I created the home page for the website. I wanted to make a good l
 ### Sebastian Newberry
 
 ### Loc Phan
+
+For sprint 1, I created the simple version of the viewer pages. These pages allow volunteers to view organization profiles and organizations to view volunteer profiles. The pages work but they could look better and more professional.
+For sprint 2, I want to focus on enhancing the overall look of the pages to make them more visually appealing. I also plan to improve the spacing of the page because it feels a bit crowded. I will give the contents more room by adding proper spacing between each sections.
