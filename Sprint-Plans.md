@@ -36,6 +36,7 @@ Expected work hours:
 - 5 people, 8 hours of work per person per week.
 - ~3 weeks of project work in sprint one.
 - 5 * 8 * 3 = ~120 total hours of work.
+- No expected events or limitations that should prevent us from getting this much work done.
 
 # Sprint 2
 
