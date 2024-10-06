@@ -64,4 +64,4 @@ We worked on our retrospective and our sprint plan for sprint 2.
 
 **Ian**
 
-**Jacob**
+**Jacob** is continuing to implement the carousel feature on the home page.
