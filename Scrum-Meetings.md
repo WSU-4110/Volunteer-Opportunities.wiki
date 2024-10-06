@@ -55,3 +55,13 @@ We worked on our retrospective and our sprint plan for sprint 2.
 **Jacob** wishes to add a carousel for the profiles on the home page, implement animations into some of the elements, and add an image slideshow with a typewriter animation to make the website more professional.
 
 ### 10/6/2024
+
+**Parsa**
+
+**Loc**
+
+**Sebastian**
+
+**Ian**
+
+**Jacob**
