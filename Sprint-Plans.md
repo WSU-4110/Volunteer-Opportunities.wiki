@@ -40,7 +40,36 @@
 
 # Sprint 2
 
+### Sebastian Newberry
 
+**Complete FR 14 \<Initiate Individual Conversations\> and I will work on some sprint 3 plans including FR-15 \<Viewing history of a Conversation\> along with FR-9 \<Contact Access Through Listings\>**
+* Work closely with Loc on FR-9 due to contact access being an important part of the viewer page.
+* Help Ian if he needs help on configuring file upload for pictures for users and organizations.
+
+### Parsa Nematollahe
+
+**Complete FR-10 \<Search for Keywords\> and FR-12 \<View Compatible Listings\>**
+* Make some aesthetic changes to the explore page and navigation bar.
+* Add a contact volunteer/organization feature to listings.
+
+### Jacob Ulbrich
+
+**Update the home page ([FR-16] <Homepage Display>)**
+* Add some animations onto the page such as a carousel, typewriter and image slideshow
+* Make the home page look as professional and complete as possible
+* Assisting the other teammates as much as possible.
+
+### Loc Phan
+
+**Work on FR-9 \<Contact Access Through Listings\>**
+* Finish working on the viewer pages
+* Collaborate with Sebastian to work on FR-9.
+* Assist other team members as needed.
+
+### Ian Crowe-Sittig
+**Work on FR 7<edit profile>**
+* Set up S3 bucket for file storage.
+* Add picture uploading for profile and organizations.
 
 ## Expected work hours: ##
 - 5 people, 8 hours of work per person per week.
