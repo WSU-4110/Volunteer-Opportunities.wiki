@@ -48,7 +48,7 @@ We worked on our retrospective and our sprint plan for sprint 2.
 
 **Loc** wishes to further refine the viewer pages to make them more aesthetic and functional.
 
-**Sebastian** wishes to work on making the messaging page functional
+**Sebastian** wishes to work on making the messaging page functional. He also will work on adjusting database tables to fit the messaging requirement.
 
 **Ian** wishes to finish FR-7 (Editing account profile information), implementing file storage in an AWS bucket, work on displaying listings on the Organization and Volunteer pages, and making his pages more aesthetic.
 
