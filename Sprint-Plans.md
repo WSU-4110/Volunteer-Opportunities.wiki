@@ -32,6 +32,8 @@
 * Work on page to enter Organization information
 * Work on organization display page 
 
+Expected work hours: 5 people, 8 hours of work per person per week, ~3 weeks of project work in sprint one. 5 * 8 * 3 = ~120 total hours of work.
+
 # Sprint 2
 
 # Sprint 3
