@@ -24,6 +24,14 @@ For sprint 1, I created the home page for the website. I wanted to make a good l
 
 ### Sebastian Newberry
 
+For sprint 1, I was able to setup all of the platforms and third-party services that our website is going to use. I setup the general structure of our database including the columns and tables that we are going to use in our website. We are still adjusting things as we go, and we are still making changes to our schema, but we are getting very close to finalizing this part of our website.
+
+Additionally, I helped work on some of the features of the site. I worked on:
+
+- Configuring a toggle switch to allow users of the website to switch between volunteer and organization profiles. I implemented a Zustand store to make getting the current status of a user as a volunteer or organization very easy.
+- Creating the navigation bar and setting up links to all of the other pages. I also setup 404 pages, and error pages for debugging purposes and just in case the user does something unexpected.
+- A messaging page where a user is able to initiate conversations with other users. I am planning on implementing the messaging functionality of the website into this page eventually. For now, it is just a page to initiate conversations with other volunteers on the platform. I will add to this functionality in sprint 2 to allow for users to initiate conversations with organizations and also for users to message each other within conversations.
+
 ### Loc Phan
 
 For sprint 1, I created the simple version of the viewer pages. These pages allow volunteers to view organization profiles and organizations to view volunteer profiles. The pages work but they could look better and more professional.
