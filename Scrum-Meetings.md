@@ -74,7 +74,7 @@ We discussed our plans for the project
 
 **Parsa** wants to finalize UI changes to listings on explore page and implement talent filtering panel
 
-**Loc** 
+**Loc** wants to finish the viewr pages and tart working on the front end for the login page.
 
 **Sebastian** wants to work on messaging and chatting pages
 
