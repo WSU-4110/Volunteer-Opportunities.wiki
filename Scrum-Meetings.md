@@ -67,3 +67,17 @@ We finished the sprint 2 plan and the sprint 1 retrospective.
 **Ian** is working on setting up S3 bucket for file storage
 
 **Jacob** is continuing to implement the carousel feature on the home page.
+
+### 10/11/2024
+
+We discussed our plans for the project
+
+**Parsa** wants to finalize UI changes to listings on explore page and implement talent filtering panel
+
+**Loc** 
+
+**Sebastian** wants to work on messaging and chatting pages
+
+**Ian** wants to finish the S3 bucket
+
+**Jacob** wants to fix issues with his carousel, work on authorization page, and works towards finishing homepage design
