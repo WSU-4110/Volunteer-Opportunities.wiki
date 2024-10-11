@@ -76,7 +76,9 @@ We discussed our plans for the project
 
 **Loc** 
 
-**Sebastian** wants to work on messaging and chatting pages
+**Sebastian** wants to work on messaging and chatting pages.
+
+We decided to stop using Convex for file storage due to the limitation of only being able to have two developers working on it at a time on the free plan.
 
 **Ian** wants to finish the S3 bucket
 
