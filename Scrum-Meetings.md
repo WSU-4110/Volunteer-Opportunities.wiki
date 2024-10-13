@@ -74,7 +74,21 @@ We discussed our plans for the project
 
 **Parsa** wants to finalize UI changes to listings on explore page and implement talent filtering panel
 
-**Loc** wants to finish the viewr pages and tart working on the front end for the login page.
+**Loc** wants to finish the viewer pages and tart working on the front end for the login page.
+
+**Sebastian** wants to work on messaging and chatting pages
+
+**Ian** wants to finish the S3 bucket
+
+**Jacob** wants to fix issues with his carousel, work on authorization page, and work towards finishing homepage design
+
+### 10/13/2024
+
+We discussed what we have and hoped to accomplish for sprint 2
+
+**Parsa** wants to finalize UI changes to listings on explore page and implement talent filtering panel
+
+**Loc** wants to finish the viewer pages and tart working on the front end for the login page.
 
 **Sebastian** wants to work on messaging and chatting pages
 
