@@ -95,3 +95,17 @@ We discussed what we have and hoped to accomplish for sprint 2
 **Ian** continue to finish the S3 bucket
 
 **Jacob** continue to fix issues with his carousel, work on authorization page, and work towards finishing homepage design
+
+### 10/18/2024
+
+We discussed more plans for the frontend of our site and how we wanted everything to work together with the backend.
+
+**Parsa** continue to finalize UI changes to listings on explore page and implement talent filtering panel
+
+**Loc** continue to finish the viewer pages and start working on the front end for the login page.
+
+**Sebastian** continue to work on messaging and chatting pages.
+
+**Ian** continue to finish the S3 bucket
+
+**Jacob** continue to fix issues with his carousel, work on authorization page, and work towards finishing homepage design
