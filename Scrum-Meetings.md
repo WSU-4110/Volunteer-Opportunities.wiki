@@ -108,4 +108,4 @@ We discussed more plans for the frontend of our site and how we wanted everythin
 
 **Ian** continue to finish the S3 bucket
 
-**Jacob** continue to fix issues with his carousel, work on authorization page, and work towards finishing homepage design
+**Jacob** finished the auto scroll and infinite loop for the carousel as well as added the typewriter. He hopes to finish the authorization page before the next meeting.
