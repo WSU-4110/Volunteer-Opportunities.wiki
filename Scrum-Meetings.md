@@ -109,3 +109,17 @@ We discussed more plans for the frontend of our site and how we wanted everythin
 **Ian** continue to finish the S3 bucket
 
 **Jacob** finished the auto scroll and infinite loop for the carousel as well as added the typewriter. He hopes to finish the authorization page before the next meeting.
+
+### 10/20/2024
+
+We discussed various design implementations we have done and wish to do.
+
+**Parsa** continue implementing talent filtering panel and search feature
+
+**Loc** continue to finish the viewer pages and start working on the front end for the login page.
+
+**Sebastian** continue to work on messaging and chatting pages.
+
+**Ian** continue to finish the S3 bucket
+
+**Jacob** finished the auto scroll and infinite loop for the carousel as well as added the typewriter. He hopes to finish the authorization page before the next meeting.
