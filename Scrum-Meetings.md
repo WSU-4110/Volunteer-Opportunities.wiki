@@ -122,4 +122,4 @@ We discussed various design implementations we have done and wish to do.
 
 **Ian** continue to finish the S3 bucket
 
-**Jacob** finished the auto scroll and infinite loop for the carousel as well as added the typewriter. He hopes to finish the authorization page before the next meeting.
+**Jacob** had a few issues with the carousel that he hopes to fix. He also continues to work on the authorization page.
