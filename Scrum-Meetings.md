@@ -116,7 +116,7 @@ We discussed various design implementations we have done and wish to do.
 
 **Parsa** continue implementing talent filtering panel and search feature
 
-**Loc** continue to finish the viewer pages and start working on the front end for the login page.
+**Loc** continue to finish the login page.
 
 **Sebastian** continue to work on messaging and chatting pages.
 
