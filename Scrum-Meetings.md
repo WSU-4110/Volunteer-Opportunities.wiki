@@ -123,3 +123,17 @@ We discussed various design implementations we have done and wish to do.
 **Ian** continue to finish the S3 bucket
 
 **Jacob** had a few issues with the carousel that he hopes to fix. He also continues to work on the authorization page.
+
+### 10/25/2024
+
+We discussed various design implementations we have done and wish to do.
+
+**Parsa** continue implementing talent filtering panel and search feature
+
+**Loc** continue to finish the login page.
+
+**Sebastian** continue to work on messaging and chatting pages.
+
+**Ian** continue to finish the S3 bucket
+
+**Jacob** had a few issues with the carousel that he hopes to fix and wants to tidy up the home page.
