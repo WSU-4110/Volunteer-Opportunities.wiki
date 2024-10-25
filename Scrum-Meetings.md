@@ -128,7 +128,7 @@ We discussed various design implementations we have done and wish to do.
 
 We discussed various design implementations we have done and wish to do.
 
-**Parsa** work on updating the UI for the talent filtering panel and search feature, updating the UI for the Navbar, and working on the create listings page.
+**Parsa** work on updating the UI for the talent filtering panel and search feature, updating the UI for the Navbar, and working on the edit listings page.
 
 **Loc** continue to finish the login page.
 
