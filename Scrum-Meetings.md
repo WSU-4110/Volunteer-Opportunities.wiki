@@ -137,3 +137,17 @@ We discussed various design implementations we have done and wish to do.
 **Ian** continue to finish the S3 bucket
 
 **Jacob** had a few issues with the carousel that he hopes to fix and wants to tidy up the home page.
+
+### 10/25/2024
+
+We discussed what we plan on doing before the end of today so that we can merge it for the next sprint. We also discussed what we wanted to do for assignment 4
+
+**Parsa** work on updating the UI for the talent filtering panel and search feature, updating the UI for the Navbar, and working on the edit listings page.
+
+**Loc** continue to finish the login page.
+
+**Sebastian** continue to work on messaging and chatting pages. This weekend I will focus on the user interface of the messaging, and getting all of the correct messages to show up for different conversations.
+
+**Ian** continue to finish the S3 bucket
+
+**Jacob** had a few issues with the carousel that he hopes to fix and wants to tidy up the home page.
