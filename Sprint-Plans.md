@@ -82,3 +82,15 @@
 
 
 # Sprint 3
+
+### Sebastian Newberry
+
+### Parsa Nematollahe
+
+### Jacob Ulbrich
+
+### Loc Phan
+
+### Ian Crowe-Sittig
+
+## Expected work hours: ##
