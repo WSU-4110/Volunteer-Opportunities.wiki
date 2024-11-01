@@ -151,3 +151,17 @@ We discussed what we plan on doing before the end of today so that we can merge 
 **Ian** continue to finish the S3 bucket
 
 **Jacob** had a few issues with the carousel that he hopes to fix and wants to tidy up the home page.
+
+### 11/01/2024
+
+We worked on the sprint 2 review and retrospective and discussed what we had planned for sprint 3.
+
+**Parsa** wants to update the UI for the Navbar, update the UI for the messaging page, and work on the edit listings page.
+
+**Loc** continue to finish the login page.
+
+**Sebastian** continue to work on messaging and chatting pages. This weekend I will focus on the user interface of the messaging, and getting all of the correct messages to show up for different conversations.
+
+**Ian** continue to finish the S3 bucket
+
+**Jacob** had a few issues with the carousel that he hopes to fix and wants to tidy up the home page.
