@@ -39,3 +39,13 @@ For sprint 1, I created the simple version of the viewer pages. These pages allo
 For sprint 2, I want to focus on enhancing the overall look of the pages to make them more visually appealing. I also plan to improve the spacing of the page because it feels a bit crowded. I will give the contents more room by adding proper spacing between each sections.
 
 # Sprint 2
+
+### Parsa Nematollahe
+
+### Ian Crowe-Sittig
+
+### Jacob Ulbrich
+
+### Sebastian Newberry
+
+### Loc Phan
