@@ -87,6 +87,10 @@
 
 ### Parsa Nematollahe
 
+**Complete FR-8 \<Viewing relevant deadlines and information of listings\>, FR-9 \<Contact Access Through Listings\>, and FR-12 \<View Compatible Listings\>**
+* Make some aesthetic changes to the navigation bar and messaging page.
+* Complete edit listing page
+
 ### Jacob Ulbrich
 
 ### Loc Phan
