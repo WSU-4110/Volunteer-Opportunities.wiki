@@ -42,6 +42,10 @@ For sprint 2, I want to focus on enhancing the overall look of the pages to make
 
 ### Parsa Nematollahe
 
+For sprint 2, I updated the aesthetics of the explore page and its listings, I created various search bars that users can use to find their desired listing, and I started working on an edit page for listings so that elements of that listings can be modified and additional talents can be added.
+
+For sprint 3, I wish to add deadline, date, and contact information to the listings, add a search compatible listing button to the explore page, make aesthetic changes to the navigation bar and the chatting page, and complete the edit listing page.
+
 ### Ian Crowe-Sittig
 
 ### Jacob Ulbrich
