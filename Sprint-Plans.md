@@ -84,6 +84,7 @@
 # Sprint 3
 
 ### Sebastian Newberry
+**Complete FR-15 \<Viewing history of a conversation\> and help out on styling some of the pages of our website. We have to work on styling the create/view organization and volunteer pages, and also the styling of the explore page.**
 
 ### Parsa Nematollahe
 
