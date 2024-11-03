@@ -166,7 +166,7 @@ We worked on the sprint 2 review and retrospective and discussed what we had pla
 
 **Jacob** had a few issues with the carousel that he hopes to fix and wants to tidy up the home page.
 
-### 11/01/2024
+### 11/03/2024
 
 We discussed what we had completed and planned out how we were going to work on assignment 5 (unit testing).
 
@@ -178,4 +178,4 @@ We discussed what we had completed and planned out how we were going to work on 
 
 **Ian** continue to finish the S3 bucket
 
-**Jacob** had a few issues with the carousel that he hopes to fix and wants to tidy up the home page.
+**Jacob** wants to implement a different typewriter with an image slider.
