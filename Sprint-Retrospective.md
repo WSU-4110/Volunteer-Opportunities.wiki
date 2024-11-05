@@ -56,4 +56,8 @@ For sprint 3, I want to implement a different typewriter as it would fit better 
 
 ### Sebastian Newberry
 
+For sprint 2, I completed the messaging page. I was able to grab all of the messages and conversations from the database that belong to an organization or a volunteer. I also was able to configure the database to support group chats so that we can add people to conversations. Lastly, I added support for creating conversations between two organizations, one volunteer and one organization, and two volunteers.
+
+For sprint 3, I plan on working on fixing the frontend and styling for most of our pages. I also plan on adding some functionality to the explore page to allow organizations to post listings that have a desired number of people and potentially listings that seek a desired number of people with specific talents. I also want to help configure adding groups and users to a conversation. Lastly, I plan on helping others integrate websockets into the messaging page.
+
 ### Loc Phan
