@@ -50,6 +50,10 @@ For sprint 3, I wish to add deadline, date, and contact information to the listi
 
 ### Jacob Ulbrich
 
+For sprint 2, I focused on updating the home page to add some visual effects to make the page look more professional. I first added a typewriter at the top of the page to catch the eye of the user. I also added a carousel at the bottom of the page as previously it was just one long list. I added an auto-scroll function on the carousel as well as some minor design changes at the end of the sprint.
+
+For sprint 3, I want to implement a different typewriter as it would fit better for our site and implement an image slideshow. I am also going to help with any aesthetic changes to the other pages and assist with the messaging page as needed.
+
 ### Sebastian Newberry
 
 ### Loc Phan
