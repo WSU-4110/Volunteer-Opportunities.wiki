@@ -86,6 +86,8 @@
 ### Sebastian Newberry
 **Complete FR-15 \<Viewing history of a conversation\> and help out on styling some of the pages of our website. We have to work on styling the create/view organization and volunteer pages, and also the styling of the explore page.**
 
+* Fix the styling on the explore page, profile pages, and also the mobile view of the messaging, and home page of our website.
+* Complete the viewing history of a conversation and potentially adding a limit to how many messages get pulled from the database at a time and adding a loading spinner when the user scrolls up to pull more messages from the database.
 ### Parsa Nematollahe
 
 **Complete FR-8 \<Viewing relevant deadlines and information of listings\>, FR-9 \<Contact Access Through Listings\>, and FR-12 \<View Compatible Listings\>**
