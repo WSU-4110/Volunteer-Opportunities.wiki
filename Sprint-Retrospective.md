@@ -48,6 +48,10 @@ For sprint 3, I wish to add deadline, date, and contact information to the listi
 
 ### Ian Crowe-Sittig
 
+For sprint 2 I worked on the setting up s3 to be used to store images on the bucket. Also added the image upload to organization and user pages
+
+For sprint 3 I want to continue working on s3 and the edit pages
+
 ### Jacob Ulbrich
 
 For sprint 2, I focused on updating the home page to add some visual effects to make the page look more professional. I first added a typewriter at the top of the page to catch the eye of the user. I also added a carousel at the bottom of the page as previously it was just one long list. I added an auto-scroll function on the carousel as well as some minor design changes at the end of the sprint.
