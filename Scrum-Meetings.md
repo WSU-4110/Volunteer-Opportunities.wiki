@@ -179,3 +179,17 @@ We discussed what we had completed and planned out how we were going to work on 
 **Ian** continue to finish the S3 bucket
 
 **Jacob** wants to implement a different typewriter with an image slider.
+
+### 11/08/2024
+
+We discussed what he have worked on since the previous meeting.
+
+**Parsa** wants to update the UI for the Navbar, update the UI for the messaging page, and work on the edit listings page.
+
+**Loc** continue to finish the login page.
+
+**Sebastian** continue to work on messaging and chatting pages. This weekend I will focus on the user interface of the messaging, and getting all of the correct messages to show up for different conversations.
+
+**Ian** continue to finish the S3 bucket
+
+**Jacob** is almost finished with the new typewriter.
