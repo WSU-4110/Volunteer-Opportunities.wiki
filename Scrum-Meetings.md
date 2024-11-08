@@ -174,7 +174,7 @@ We discussed what we had completed and planned out how we were going to work on 
 
 **Loc** continue to finish the login page.
 
-**Sebastian** continue to work on messaging and chatting pages. This weekend I will focus on the user interface of the messaging, and getting all of the correct messages to show up for different conversations.
+**Sebastian** continue to work on messaging and chatting pages. I will also work on the styling of different parts of the website, and also adding email, phone number, and address fields to our form for organizations.
 
 **Ian** continue to finish the S3 bucket
 
