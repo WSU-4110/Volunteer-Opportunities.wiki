@@ -99,9 +99,9 @@
 ### Loc Phan
 
 ### Ian Crowe-Sittig
-** 
-*Make style changes to the edit user and organization pages.
-*Finalize s3 setup and implement it on all pages where necessary.
-*Fix add file option so that you can only add one file on the user and organization pages.
+** Make sure pages fit with [NFR-4] \<Page loading speed\> and [NFR-3] \<Profile Data Security\>
+* Make style changes to the edit user and organization pages.
+* Finalize s3 setup and implement it on all pages where necessary.
+* Fix add file option so that you can only add one file on the user and organization pages.
 
 ## Expected work hours: ##
