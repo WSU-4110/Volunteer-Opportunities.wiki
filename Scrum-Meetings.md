@@ -130,7 +130,7 @@ We discussed various design implementations we have done and wish to do.
 
 **Parsa** work on updating the UI for the talent filtering panel and search feature, updating the UI for the Navbar, and working on the edit listings page.
 
-**Loc** continue to finish the login page.
+**Loc** work on adding a map feature for organization viewer page.
 
 **Sebastian** continue to work on messaging and chatting pages. This weekend I will focus on the user interface of the messaging, and getting all of the correct messages to show up for different conversations.
 
@@ -144,7 +144,7 @@ We discussed what we plan on doing before the end of today so that we can merge 
 
 **Parsa** work on updating the UI for the talent filtering panel and search feature, updating the UI for the Navbar, and working on the edit listings page.
 
-**Loc** continue to finish the login page.
+**Loc** continue work on adding a map feature for organization viewer page.
 
 **Sebastian** continue to work on messaging and chatting pages. This weekend I will focus on the user interface of the messaging, and getting all of the correct messages to show up for different conversations.
 
@@ -158,7 +158,7 @@ We worked on the sprint 2 review and retrospective and discussed what we had pla
 
 **Parsa** wants to update the UI for the Navbar, update the UI for the messaging page, and work on the edit listings page.
 
-**Loc** continue to finish the login page.
+**Loc** continue work on adding a map feature for organization viewer page.
 
 **Sebastian** continue to work on messaging and chatting pages. This weekend I will focus on the user interface of the messaging, and getting all of the correct messages to show up for different conversations.
 
@@ -172,7 +172,7 @@ We discussed what we had completed and planned out how we were going to work on 
 
 **Parsa** wants to update the UI for the Navbar, update the UI for the messaging page, and work on the edit listings page.
 
-**Loc** continue to finish the login page.
+**Loc** add finishing touch to login page, and viewer pages.
 
 **Sebastian** continue to work on messaging and chatting pages. I will also work on the styling of different parts of the website, and also adding email, phone number, and address fields to our form for organizations.
 
@@ -186,7 +186,7 @@ We discussed what he have worked on since the previous meeting.
 
 **Parsa** wants to update the UI for the Navbar, update the UI for the messaging page, and work on the edit listings page.
 
-**Loc** continue to finish the login page.
+**Loc** add finishing touch to login page, and viewer pages.
 
 **Sebastian** continue to work on messaging and chatting pages. This weekend I will focus on the user interface of the messaging, and getting all of the correct messages to show up for different conversations.
 
