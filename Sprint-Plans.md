@@ -98,6 +98,10 @@
 
 ### Loc Phan
 
+* Complete login page.
+* Complete viewer page for organizations and volunteers.
+* Assist other members as needed. 
+
 ### Ian Crowe-Sittig
 **Make sure pages fit with [NFR-4] \<Page loading speed\> and [NFR-3] \<Profile Data Security\>**
 * Make style changes to the edit user and organization pages.
