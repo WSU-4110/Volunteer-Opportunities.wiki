@@ -193,3 +193,17 @@ We discussed what he have worked on since the previous meeting.
 **Ian** continue to finish the S3 bucket
 
 **Jacob** is almost finished with the new typewriter.
+
+### 11/10/2024
+
+We discussed what he have worked on since the previous meeting.
+
+**Parsa** wants to update the UI for the Navbar, update the UI for the messaging page, and work on the edit listings page.
+
+**Loc** add finishing touch to login page, and viewer pages.
+
+**Sebastian** continue to work on messaging and chatting pages. This weekend I will focus on the user interface of the messaging, and getting all of the correct messages to show up for different conversations.
+
+**Ian** continue to finish the S3 bucket
+
+**Jacob** is almost finished with the new typewriter.
