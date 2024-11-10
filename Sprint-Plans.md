@@ -99,7 +99,7 @@
 ### Loc Phan
 
 * Complete login page.
-* Complete viewer page for organizations and volunteers.
+* Complete viewer pages for organizations and volunteers.
 * Assist other members as needed. 
 
 ### Ian Crowe-Sittig
