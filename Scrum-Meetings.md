@@ -204,6 +204,6 @@ We discussed what he have worked on since the previous meeting.
 
 **Sebastian** continue to work on messaging and chatting pages. This weekend I will focus on the user interface of the messaging, and getting all of the correct messages to show up for different conversations.
 
-**Ian** continue to finish the S3 bucket
+**Ian** Finished s3 setup. Will be working on adding fields to edit organization page 
 
 **Jacob** is almost finished with the new typewriter.
