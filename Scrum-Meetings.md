@@ -188,7 +188,7 @@ We discussed what he have worked on since the previous meeting.
 
 **Loc** add finishing touch to login page, and viewer pages.
 
-**Sebastian** continue to work on messaging and chatting pages. This weekend I will focus on the user interface of the messaging, and getting all of the correct messages to show up for different conversations.
+**Sebastian** continue to work on messaging and chatting pages. This weekend I will focus on the user interface of the messaging, and getting all of the correct messages to show up for different conversations. I will also focus on adding address, email, and phone number to the "add organization" forms.
 
 **Ian** continue to finish the S3 bucket
 
@@ -202,7 +202,7 @@ We discussed what he have worked on since the previous meeting.
 
 **Loc** add finishing touch to login page, and viewer pages.
 
-**Sebastian** continue to work on messaging and chatting pages. This weekend I will focus on the user interface of the messaging, and getting all of the correct messages to show up for different conversations.
+**Sebastian** Finished working on adding addresses to the "add organization" page and I will start working on changing the design of the explore page, and making the edit listing page functional.
 
 **Ian** Finished s3 setup. Will be working on adding fields to edit organization page 
 
