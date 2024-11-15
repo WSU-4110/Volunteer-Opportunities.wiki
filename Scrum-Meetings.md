@@ -196,7 +196,7 @@ We discussed what he have worked on since the previous meeting.
 
 ### 11/10/2024
 
-We discussed what he have worked on since the previous meeting.
+We discussed what we have worked on since the previous meeting.
 
 **Parsa** wants to update the UI for the Navbar, update the UI for the messaging page, and work on the edit listings page.
 
@@ -206,4 +206,4 @@ We discussed what he have worked on since the previous meeting.
 
 **Ian** Finished s3 setup. Will be working on adding fields to edit organization page 
 
-**Jacob** is almost finished with the new typewriter.
+**Jacob** implemented the new typewriter and worked with Sebastian to add a fade in/out effect. He also hopes to implement a new font and clean the page up.
