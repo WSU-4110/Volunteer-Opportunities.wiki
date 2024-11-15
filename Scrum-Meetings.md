@@ -207,3 +207,17 @@ We discussed what we have worked on since the previous meeting.
 **Ian** Finished s3 setup. Will be working on adding fields to edit organization page 
 
 **Jacob** implemented the new typewriter and worked with Sebastian to add a fade in/out effect. He also hopes to implement a new font and clean the page up.
+
+### 11/15/2024
+
+We discussed what we have worked on since the previous meeting and planned how we were going to merge our branches before the end of sprint 3.
+
+**Parsa** wants to update the UI for the messaging page
+
+**Loc** add finishing touch to login page, and viewer pages.
+
+**Sebastian** Finished working on adding addresses to the "add organization" page and I will start working on changing the design of the explore page, and making the edit listing page functional.
+
+**Ian** Finished s3 setup. Will be working on adding fields to edit organization page 
+
+**Jacob** implemented the new typewriter and worked with Sebastian to add a fade in/out effect. He also hopes to implement a new font and clean the page up.
