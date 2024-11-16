@@ -218,6 +218,6 @@ We discussed what we have worked on since the previous meeting and planned how w
 
 **Sebastian** Finished working on adding addresses to the "add organization" page and I will start working on changing the design of the explore page, and making the edit listing page functional.
 
-**Ian** Finished s3 setup. Will be working on adding fields to edit organization page 
+**Ian** Will be working on editing pages. Write tests for Edit pages.
 
 **Jacob** implemented the new typewriter and worked with Sebastian to add a fade in/out effect. He also hopes to implement a new font and clean the page up.
