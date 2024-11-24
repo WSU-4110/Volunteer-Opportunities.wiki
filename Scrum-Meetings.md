@@ -248,4 +248,4 @@ We discussed what we have worked on since the previous meeting.
 
 **Ian** Will be working on editing pages. Write tests for Edit pages.
 
-**Jacob** continues to implement better UI elements such as a new font.
+**Jacob** worked on more UI changes and added his unit tests.
