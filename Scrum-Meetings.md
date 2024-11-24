@@ -249,3 +249,17 @@ We discussed what we have worked on since the previous meeting.
 **Ian** Will be working on editing pages. Write tests for Edit pages.
 
 **Jacob** worked on more UI changes and added his unit tests.
+
+### 11/24/2024
+
+We discussed what we have worked on since the previous meeting.
+
+**Parsa** wants to update the UI for the messaging page
+
+**Loc** add finishing touch to login page, and viewer pages.
+
+**Sebastian** Finished working on adding addresses to the "add organization" page and I will start working on changing the design of the explore page, and making the edit listing page functional.
+
+**Ian** Will be working on editing pages. Write tests for Edit pages.
+
+**Jacob** worked on more UI changes and added his unit tests.
