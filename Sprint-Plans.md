@@ -74,7 +74,7 @@
 
 ## Expected work hours: ##
 - 5 people, 8 hours of work per person per week.
-- ~3.5 weeks of project work in sprint one.
+- ~3.5 weeks of project work in sprint two.
 - 5 * 8 * 3.5 = ~140 total hours of work.
 - Break on 10/14/2024-10/15/2024. -2 total work hours for the group.
 - Test on 10/10/2024. Our group is going to focus on studying for this during the early parts of the week. -20 total works hours for the group.
@@ -109,3 +109,8 @@
 * Fix add file option so that you can only add one file on the user and organization pages.
 
 ## Expected work hours: ##
+5 people, 8 hours of work per person per week.
+~4 weeks of project work in sprint three.
+5 * 8 * 4 = ~160 total hours of work.
+Break on 11/26/2024-12/1/2024. -20 total work hours for the group.
+Total projected work hours: 140
