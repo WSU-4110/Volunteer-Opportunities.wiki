@@ -202,7 +202,7 @@ We discussed what we have worked on since the previous meeting.
 
 **Loc** add finishing touch to login page, and viewer pages.
 
-**Sebastian** Finished working on adding addresses to the "add organization" page and I will start working on changing the design of the explore page, and making the edit listing page functional.
+**Sebastian** I was able to get the address, email, and phone number fields on the "add organization" form working. Now I am working on adding a map to display listings on the explore page on a map.
 
 **Ian** Finished s3 setup. Will be working on adding fields to edit organization page 
 
@@ -216,7 +216,7 @@ We discussed what we have worked on since the previous meeting and planned how w
 
 **Loc** add finishing touch to login page, and viewer pages.
 
-**Sebastian** Finished working on adding addresses to the "add organization" page and I will start working on changing the design of the explore page, and making the edit listing page functional.
+**Sebastian** Continuing to work on integrating mapbox with the explore page, and adding markers and popup boxes to the map when you click on a specific listing to see additional information.
 
 **Ian** Will be working on editing pages. Write tests for Edit pages.
 
@@ -230,7 +230,7 @@ We discussed what we have worked on since the previous meeting and planned how w
 
 **Loc** add finishing touch to login page, and viewer pages.
 
-**Sebastian** Finished working on adding addresses to the "add organization" page and I will start working on changing the design of the explore page, and making the edit listing page functional.
+**Sebastian** Finished working on the map, and started to work on the mobile views of the navigation bar, explore page, add/create organization page, and the messaging page.
 
 **Ian** Will be working on editing pages. Write tests for Edit pages.
 
@@ -244,7 +244,7 @@ We discussed what we have worked on since the previous meeting.
 
 **Loc** add finishing touch to login page, and viewer pages.
 
-**Sebastian** Finished working on adding addresses to the "add organization" page and I will start working on changing the design of the explore page, and making the edit listing page functional.
+**Sebastian** Worked on adding unit tests to the navbar and footer pages to make sure all of the links appear correctly and make sure that different links appear depending on whether the user is authenticated or not.
 
 **Ian** Will be working on editing pages. Write tests for Edit pages.
 
@@ -258,7 +258,7 @@ We discussed what we have worked on since the previous meeting.
 
 **Loc** add finishing touch to login page, and viewer pages.
 
-**Sebastian** Finished working on adding addresses to the "add organization" page and I will start working on changing the design of the explore page, and making the edit listing page functional.
+**Sebastian** Started to work on adding "add volunteer" and "add organization" buttons to the messages page to allow users to add other users to their  conversations.
 
 **Ian** Will be working on editing pages. Write tests for Edit pages.
 
