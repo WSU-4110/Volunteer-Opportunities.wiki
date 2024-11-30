@@ -262,7 +262,7 @@ We discussed what we have worked on since the previous meeting.
 
 **Ian** Will be working on editing pages. Write tests for Edit pages.
 
-**Jacob** worked on more UI changes and added his unit tests.
+**Jacob** will begin editing the home page to look better for mobile.
 
 ### 11/29/2024
 
@@ -276,4 +276,4 @@ We discussed what we have worked on since the previous meeting.
 
 **Ian** Will be working on editing pages. Write tests for Edit pages.
 
-**Jacob** worked on more UI changes and added his unit tests.
+**Jacob** is continuing to work on the carousel to make the images/text appear cleaner for mobile.
