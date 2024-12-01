@@ -277,3 +277,17 @@ We discussed what we have worked on since the previous meeting.
 **Ian** Will be working on editing pages. Write tests for Edit pages.
 
 **Jacob** is continuing to work on the carousel to make the images/text appear cleaner for mobile.
+
+### 12/01/2024
+
+We discussed what we have worked on since the previous meeting.
+
+**Parsa** finished working on paginations.
+
+**Loc** add finishing touch to login page, and viewer pages.
+
+**Sebastian** Started to work on adding "add volunteer" and "add organization" buttons to the messages page to allow users to add other users to their  conversations.
+
+**Ian** Will be working on editing pages. Write tests for Edit pages.
+
+**Jacob** is continuing to work on the carousel to make the images/text appear cleaner for mobile.
