@@ -95,6 +95,10 @@
 * Complete edit listing page
 
 ### Jacob Ulbrich
+* Add new typewriter with image slideshow
+* Edit homepage aesthetics
+* Finish home page
+* Make sure the home page looks okay for mobile
 
 ### Loc Phan
 
