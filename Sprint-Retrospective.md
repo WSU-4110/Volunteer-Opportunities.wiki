@@ -50,7 +50,7 @@ For sprint 3, I wish to add deadline, date, and contact information to the listi
 
 For sprint 2 I worked on the setting up s3 to be used to store images on the bucket. Also added the image upload to organization and user pages
 
-For sprint 3 I want to continue working on s3 and the edit pages
+For sprint 3 I want to continue working on s3 and the edit pages adding fields and trying to improve the appearance of the pages.
 
 ### Jacob Ulbrich
 
