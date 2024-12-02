@@ -78,7 +78,7 @@ We discussed our plans for the project
 
 **Sebastian** wants to work on messaging and chatting pages
 
-**Ian** wants to finish the S3 bucket
+**Ian** Finish setting up the S3 bucket with signed URLS
 
 **Jacob** wants to fix issues with his carousel, work on authorization page, and work towards finishing homepage design
 
@@ -162,7 +162,7 @@ We worked on the sprint 2 review and retrospective and discussed what we had pla
 
 **Sebastian** continue to work on messaging and chatting pages. This weekend I will focus on the user interface of the messaging, and getting all of the correct messages to show up for different conversations.
 
-**Ian** continue to finish the S3 bucket
+**Ian**  Working adding S3 images to messaging page.
 
 **Jacob** had a few issues with the carousel that he hopes to fix and wants to tidy up the home page.
 
@@ -176,7 +176,7 @@ We discussed what we had completed and planned out how we were going to work on 
 
 **Sebastian** continue to work on messaging and chatting pages. I will also work on the styling of different parts of the website, and also adding email, phone number, and address fields to our form for organizations.
 
-**Ian** continue to finish the S3 bucket
+**Ian**  Working adding S3 images to messaging page.
 
 **Jacob** wants to implement a different typewriter with an image slider.
 
@@ -190,7 +190,7 @@ We discussed what he have worked on since the previous meeting.
 
 **Sebastian** continue to work on messaging and chatting pages. This weekend I will focus on the user interface of the messaging, and getting all of the correct messages to show up for different conversations. I will also focus on adding address, email, and phone number to the "add organization" forms.
 
-**Ian** continue to finish the S3 bucket
+**Ian** Working adding S3 images to messaging page.
 
 **Jacob** is almost finished with the new typewriter.
 
@@ -204,7 +204,7 @@ We discussed what we have worked on since the previous meeting.
 
 **Sebastian** I was able to get the address, email, and phone number fields on the "add organization" form working. Now I am working on adding a map to display listings on the explore page on a map.
 
-**Ian** Finished s3 setup. Will be working on adding fields to edit organization page 
+**Ian** Finished s3 setup changed to signed urls. Will be working on adding fields to edit organization page 
 
 **Jacob** implemented the new typewriter and worked with Sebastian to add a fade in/out effect. He also hopes to implement a new font and clean the page up.
 
@@ -274,7 +274,7 @@ We discussed what we have worked on since the previous meeting.
 
 **Sebastian** Started to work on adding "add volunteer" and "add organization" buttons to the messages page to allow users to add other users to their  conversations.
 
-**Ian** Will be working on editing pages. Write tests for Edit pages.
+**Ian** Add Delete image to delete listing.
 
 **Jacob** is continuing to work on the carousel to make the images/text appear cleaner for mobile.
 
@@ -288,6 +288,6 @@ We discussed what we have worked on since the previous meeting.
 
 **Sebastian** Started to work on adding "add volunteer" and "add organization" buttons to the messages page to allow users to add other users to their  conversations.
 
-**Ian** Will be working on editing pages. Write tests for Edit pages.
+**Ian** Finish working on CI and combining tests.
 
 **Jacob** is continuing to work on the carousel to make the images/text appear cleaner for mobile.
