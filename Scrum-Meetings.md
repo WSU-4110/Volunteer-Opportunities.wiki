@@ -258,7 +258,7 @@ We discussed what we have worked on since the previous meeting.
 
 **Loc** add finishing touch to login page, and viewer pages.
 
-**Sebastian** Started to work on adding "add volunteer" and "add organization" buttons to the messages page to allow users to add other users to their  conversations.
+**Sebastian** Started working on integrating filter listings functionality into the explore page. Right now we have a scrollbar for the listings when the filter button is pressed. I am trying to integrate the pagination with filtering so that the scrollbar no longer appears and only two listings appear at a time when searching.
 
 **Ian** Will be working on editing pages. Write tests for Edit pages.
 
@@ -272,7 +272,7 @@ We discussed what we have worked on since the previous meeting.
 
 **Loc** add finishing touch to login page, and viewer pages.
 
-**Sebastian** Started to work on adding "add volunteer" and "add organization" buttons to the messages page to allow users to add other users to their  conversations.
+**Sebastian** Continued to work on the filter listings functionality.
 
 **Ian** Add Delete image to delete listing.
 
@@ -286,7 +286,7 @@ We discussed what we have worked on since the previous meeting.
 
 **Loc** add finishing touch to login page, and viewer pages.
 
-**Sebastian** Started to work on adding "add volunteer" and "add organization" buttons to the messages page to allow users to add other users to their  conversations.
+**Sebastian** Finished the filter listings functionality and integrating it with the pagination on the site. I also contributed a little to the README.md and installation.md files.
 
 **Ian** Finish working on CI and combining tests.
 
