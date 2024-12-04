@@ -78,6 +78,8 @@ For Sprint 3, I plan to add a map feature to the organization viewer page. This 
 
 ### Jacob Ulbrich
 
+For Sprint 3, I focused all of my time on completely finishing the website's home page. I implemented a different typewriter component and added an image slideshow that moves in sync with it. I also made a few small UI changes to the page as well. Lastly, I edited some of the text and images to make the page look better on smaller windows.
+
 ### Sebastian Newberry
 
 ### Loc Phan
