@@ -69,3 +69,15 @@ For sprint 3, I plan on working on fixing the frontend and styling for most of o
 For Sprint 2, I worked on improving the design of the viewer pages to make them look cleaner and more professional. I added new elements, rearranged the content to improve the layout, and focused on making the page easy to read and use. I also created a login page that allows users to sign in with their Google accounts, making it quicker and easier for them to access their profiles.
 
 For Sprint 3, I plan to add a map feature to the organization viewer page. This will let organizations enter their address, which will then show up as a pin on the map. Additionally, I will focus on wrapping up all my pages, making sure each is fully complete and consistent with the project’s overall design and functionality.
+
+# Sprint 3
+
+### Parsa Nematollahe
+
+### Ian Crowe-Sittig
+
+### Jacob Ulbrich
+
+### Sebastian Newberry
+
+### Loc Phan
