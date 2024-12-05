@@ -290,4 +290,4 @@ We discussed what we have worked on since the previous meeting.
 
 **Ian** Finish working on CI and combining tests.
 
-**Jacob** is continuing to work on the carousel to make the images/text appear cleaner for mobile.
+**Jacob** finished working on the carousel and other text features to make the page cleaner for mobile/smaller pages.
