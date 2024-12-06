@@ -228,7 +228,7 @@ We discussed what we have worked on since the previous meeting and planned how w
 
 **Parsa** wants to update the UI for the messaging page
 
-**Loc** add finishing touch to login page, and viewer pages.
+**Loc** Working on adding volunteers of the listing of organizations on organization viewer page.
 
 **Sebastian** Finished working on the map, and started to work on the mobile views of the navigation bar, explore page, add/create organization page, and the messaging page.
 
@@ -256,7 +256,7 @@ We discussed what we have worked on since the previous meeting.
 
 **Parsa** wants to update the UI for the messaging page
 
-**Loc** add finishing touch to login page, and viewer pages.
+**Loc** Working on adding volunteers of the listing of organizations on organization viewer page.
 
 **Sebastian** Started working on integrating filter listings functionality into the explore page. Right now we have a scrollbar for the listings when the filter button is pressed. I am trying to integrate the pagination with filtering so that the scrollbar no longer appears and only two listings appear at a time when searching.
 
@@ -270,7 +270,7 @@ We discussed what we have worked on since the previous meeting.
 
 **Parsa** finished working on paginations.
 
-**Loc** add finishing touch to login page, and viewer pages.
+**Loc** fix the look of organization viewer page on mobile.
 
 **Sebastian** Continued to work on the filter listings functionality.
 
@@ -284,7 +284,7 @@ We discussed what we have worked on since the previous meeting.
 
 **Parsa** finished working on paginations.
 
-**Loc** add finishing touch to login page, and viewer pages.
+**Loc** fix the look of organization viewer page on mobile.
 
 **Sebastian** Finished the filter listings functionality and integrating it with the pagination on the site. I also contributed a little to the README.md and installation.md files.
 
