@@ -83,3 +83,5 @@ For Sprint 3, I focused all of my time on completely finishing the website's hom
 ### Sebastian Newberry
 
 ### Loc Phan
+
+For Sprint 3, I worked on making the organization viewer page look better and work well on mobile devices. I improved the layout, fixed spacing issues, and made sure the design looks good on different screen sizes. I also added a new feature that shows a list of volunteers for the listings directly on the organization viewer page. This makes it easier for organizations to see and manage volunteers for their opportunities.
