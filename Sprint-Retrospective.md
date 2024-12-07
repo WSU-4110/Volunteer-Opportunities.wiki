@@ -75,6 +75,7 @@ For Sprint 3, I plan to add a map feature to the organization viewer page. This 
 ### Parsa Nematollahe
 
 ### Ian Crowe-Sittig
+For Sprint 3, I focused of debugging the s3 interface.  I added delete from s3 to the listings for when a listing is deleted. I made some changes to the User Interface of the other forms pages. Finally I spent worked on setting up the build script and integrating the unit tests for CI.
 
 ### Jacob Ulbrich
 
