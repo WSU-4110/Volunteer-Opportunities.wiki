@@ -74,6 +74,8 @@ For Sprint 3, I plan to add a map feature to the organization viewer page. This 
 
 ### Parsa Nematollahe
 
+For Sprint 3, I focused on functional and aesthetic features on the explore and edit page. I implemented various UI improvements to the explore and edit page, and I implemented a pagination on the explore page so that users can more easily explore through all the listings. 
+
 ### Ian Crowe-Sittig
 For Sprint 3, I focused of debugging the s3 interface.  I added delete from s3 to the listings for when a listing is deleted. I made some changes to the User Interface of the other forms pages. Finally I spent worked on setting up the build script and integrating the unit tests for CI.
 
