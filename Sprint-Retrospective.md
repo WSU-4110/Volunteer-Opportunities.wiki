@@ -85,6 +85,8 @@ For Sprint 3, I focused all of my time on completely finishing the website's hom
 
 ### Sebastian Newberry
 
+For Sprint 3, I focused on finishing all features of the messaging, and also helping out with the explore page. I helped with the aesthetics and design of the explore page, and I also implemented realtime messaging into the messenger that I have been working on throughout the project. I was also able to add the feature of adding other users to a conversation, and I was able to finish all of the group chat functionality around the messaging feature. I was also able to implement mapbox into our forms to allow for addresses to be searched and verified, and to also display maps with markers on them to show where listings were taking place.
+
 ### Loc Phan
 
 For Sprint 3, I worked on making the organization viewer page look better and work well on mobile devices. I improved the layout, fixed spacing issues, and made sure the design looks good on different screen sizes. I also added a new feature that shows a list of volunteers for the listings directly on the organization viewer page. This makes it easier for organizations to see and manage volunteers for their opportunities.
